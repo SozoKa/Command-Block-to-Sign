@@ -7,3 +7,7 @@
 
 1.1.0
 - Added support for dye colored signs and glowing signs
+
+1.1.1
+- Made the loading message appear only if you have the tag "convention.debug"
+- Moved the datapack's advancements icons to the community's convention tab.
