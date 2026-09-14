@@ -1,0 +1,105 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Command Blocks to Sign",
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": "v1.1.2",
+          "bold": true
+        },
+        "\n",
+        {
+          "translate": "sozoka.by",
+          "fallback": "By %s",
+          "with": [
+            {
+              "text": "SozoKa",
+              "color": "red"
+            }
+          ],
+          "color": "gray",
+          "bold": false
+        },
+        "\n\n",
+        {
+          "translate": "sozoka.made_for",
+          "fallback": "Made for %s",
+          "with": [
+            {
+              "text": "1.21.5 - 26.3",
+              "color": "white"
+            }
+          ],
+          "color": "gray",
+          "bold": false
+        },
+        "\n",
+        {
+          "translate": "sozoka.may_work",
+          "fallback": "but may work on newer versions!",
+          "color": "gray",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "cbtosign.about.description",
+        "fallback": "Convert command blocks to clickable signs by waxing a sign that has command blocks (max 4) behind it."
+      },
+      "width": 300
+    }
+  ],
+  "actions": [
+    {
+      "label": "Modrinth",
+      "tooltip": "§7§ohttps://modrinth.com/datapack/command-blocks-to-sign",
+      "action": {
+        "type": "open_url",
+        "url": "https://modrinth.com/datapack/command-blocks-to-sign"
+      }
+    },
+    {
+      "label": "YouTube",
+      "tooltip": "§7§ohttps://youtube.com/@SozoKa",
+      "action": {
+        "type": "open_url",
+        "url": "https://youtube.com/@SozoKa"
+      }
+    },
+    {
+      "label": {
+        "translate": "sozoka.issues",
+        "fallback": "Issues"
+      },
+      "tooltip": "§7§ohttps://github.com/SozoKa/Command-Blocks-to-Sign/issues",
+      "action": {
+        "type": "open_url",
+        "url": "https://github.com/SozoKa/Command-Blocks-to-Sign/issues"
+      }
+    },
+    {
+      "label": {
+        "translate": "sozoka.changelog",
+        "fallback": "Changelog"
+      },
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "cbtosign:changelog"
+      }
+    }
+  ],
+  "exit_action": {
+    "action": {
+      "type": "show_dialog",
+      "dialog": "smithed:data_packs"
+    },
+    "label": {
+      "translate": "gui.back"
+    },
+    "width": 200
+  }
+}

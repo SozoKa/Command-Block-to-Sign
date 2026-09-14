@@ -11,3 +11,8 @@
 1.1.1
 - Made the loading message appear only if you have the tag "convention.debug"
 - Moved the datapack's advancements icons to the community's convention tab.
+
+1.1.2 | 1.21.5 - 26.3 (2026/09/13)
+- Updated for 26.3
+- Removed changelog from advancements
+- Added new menu for the datapack in the pause screen with infos, links, changelog

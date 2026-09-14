@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:notice",
+  "title": [
+    "Mounts Stay Still - ",
+    {
+      "translate": "sozoka.changelog",
+      "fallback": "Changelog"
+    }
+  ],
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": "§l1.1.2 | 1.21.5 - 26.3 (2026/09/13)§7\n- Updated for 26.3\n- Removed changelog from advancements\n- Added new menu for the datapack in the pause screen with infos, links, changelog",
+      "width": 300
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": "§l1.1.1 | 1.21.5 - 26.2 (2025/09/04)§7\n- Made the loading message appear only if you have the tag \"convention.debug\"\n- Moved the datapack's advancements icons to the community's convention tab.",
+      "width": 300
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": "§l1.1.0 | 1.21.5 - 26.2 (2025/08/27)§7\n- Added support for dye colored signs and glowing signs",
+      "width": 300
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": "§l1.0.1 | 1.21.5 - 26.2 (2025/08/18)§7\n- Changed the load message title\n- Reworked overlays (now that i understand them properly...)",
+      "width": 300
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": "§l1.0.0 | 1.21.5 - 26.2 (2025/08/14)§7\n- Initial release",
+      "width": 300
+    }
+  ],
+  "can_close_with_escape": true,
+  "action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "cbtosign:about"
+    }
+  }
+}

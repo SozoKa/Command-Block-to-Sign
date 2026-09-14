@@ -6,4 +6,4 @@ execute if block ~ ~ ~ #minecraft:wall_signs[facing=east] positioned ~-1 ~ ~ if 
 execute if block ~ ~ ~ #minecraft:wall_signs[facing=south] positioned ~ ~ ~-1 if block ~ ~ ~ #cbtosign:command_blocks align xyz positioned ~.5 ~.5 ~.5 run function cbtosign:convert/init
 execute if block ~ ~ ~ #minecraft:wall_signs[facing=west] positioned ~1 ~ ~ if block ~ ~ ~ #cbtosign:command_blocks align xyz positioned ~.5 ~.5 ~.5 run function cbtosign:convert/init
 ## KILL THE MARKER
-kill @e[type=marker,tag=cbtosign_marker]
+kill @e[tag=cbtosign_marker,distance=0..,type=marker]

@@ -1,5 +1,5 @@
 {
-    "env": {
-      "useFilePolling": true
-    }
+  "env": {
+    "gameVersion": "Latest snapshot"
   }
+}

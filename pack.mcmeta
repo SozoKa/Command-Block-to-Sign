@@ -1,9 +1,26 @@
 {
+	"id": "command-blocks-to-sign",
 	"pack": {
 		"pack_format": 71,
 		"supported_formats": [71, 81],
 		"min_format": 71,
-		"max_format": 999,
-		"description": "§8By §cSozoKa §7for §d1.21.5+ §8- §7Turn command blocks into signs"
+		"max_format": 9999,
+		"description": "§7Turn command blocks into signs\n§8By §cSozoKa"
+	},
+	"overlays": {
+		"entries": [
+			{
+				"min_format": 80,
+				"max_format": 9999,
+				"formats": [80, 9999],
+				"directory": "80-1.21.6"
+			},
+			{
+				"min_format": 111,
+				"max_format": 9999,
+				"formats": [111, 9999],
+				"directory": "111-26.3"
+			}
+		]
 	}
 }
